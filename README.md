@@ -2,7 +2,7 @@
 
 ## Overview
 
-For Day 39 of the KodeKloud 100 Days of AWS challenge, I worked on hosting a static website using Amazon Simple Storage Service (Amazon S3).
+For Day 39 of the KodeKloud 50 Days of AWS challenge, I worked on hosting a static website using Amazon Simple Storage Service (Amazon S3).
 
 The objective was to deploy a publicly accessible static website by creating an S3 bucket, enabling static website hosting, configuring public access permissions, and uploading an HTML file.
 
@@ -151,6 +151,5 @@ I gained a better understanding of how object storage, static website hosting, b
 
 It also reinforced the importance of balancing accessibility with security when deploying resources in AWS.
 
-**Day 39 completed successfully!**
 
 #100DaysOfAWS #KodeKloud #AWS #AmazonS3 #CloudComputing #DevOps #CloudEngineering #LearningInPublic
